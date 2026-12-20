@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Kerim: send a message about projects or web development.">
+    <title>Contact | KRIM</title>
+</head>
+
+<body>
+
+    <main>
+        <h1>Contact Me</h1>
+
+        <!-- contact form -->
+        <form>
+            <!-- name input -->
+            <div>
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <!-- email input -->
+            <div>
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <!-- subject field pick one option -->
+            <div>
+                <label for="subject">Subject</label>
+                <select name="subject" id="subject">
+                    <option value="project-offer">Project offer</option>
+                    <option value="website-page-sections">Website page sections</option>
+                    <option value="system-for-business">System for business</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            <!-- message field long text -->
+            <div>
+                <label for="message">Message</label>
+                <textarea name="message" id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit">Send</button>
+        </form>
+    </main>
+
+</body>
+
+</html>
