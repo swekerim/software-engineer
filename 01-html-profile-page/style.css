@@ -1,0 +1,25 @@
+/* general page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #cccccc;
+    color: #000000;
+}
+
+/* headings */
+
+h1,
+h2 {
+    color: #212529;
+}
+
+/* links */
+
+a {
+    color: #0d6efd;
+}
+
+/* about me */
+
+.intro {
+    font-size: 20px;
+}
