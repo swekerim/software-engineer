@@ -52,3 +52,21 @@ img {
     max-width: 100%;
     height: auto;
 }
+
+/* header design */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* nav design */
+
+ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
