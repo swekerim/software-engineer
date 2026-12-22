@@ -1,3 +1,8 @@
+/* all elements */
+* {
+    box-sizing: border-box;
+}
+
 /* general page */
 body {
     font-family: Arial, sans-serif;
@@ -22,4 +27,28 @@ a {
 
 .intro {
     font-size: 20px;
+}
+
+/* card design */
+
+.card {
+    padding: 10px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+
+/* main design */
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* image resizing */
+
+img {
+    max-width: 100%;
+    height: auto;
 }
