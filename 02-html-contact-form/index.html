@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact Kerim: send a message about projects or web development.">
+    <link rel="stylesheet" href="style.css">
     <title>Contact | KRIM</title>
 </head>
 
@@ -16,17 +17,17 @@
         <!-- contact form -->
         <form>
             <!-- name input -->
-            <div>
+            <div class="field">
                 <label for="name">Name</label>
                 <input type="text" id="name" name="name" required>
             </div>
             <!-- email input -->
-            <div>
+            <div class="field">
                 <label for="email">Email address</label>
                 <input type="email" id="email" name="email" required>
             </div>
             <!-- subject field pick one option -->
-            <div>
+            <div class="field">
                 <label for="subject">Subject</label>
                 <select name="subject" id="subject">
                     <option value="project-offer">Project offer</option>
@@ -36,11 +37,11 @@
                 </select>
             </div>
             <!-- message field long text -->
-            <div>
+            <div class="field">
                 <label for="message">Message</label>
                 <textarea name="message" id="message" rows="4" required></textarea>
             </div>
-            <button type="submit">Send</button>
+            <button class="send-button" type="submit">Send</button>
         </form>
     </main>
 

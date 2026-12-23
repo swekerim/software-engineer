@@ -1,0 +1,80 @@
+/* all elements */
+
+* {
+    box-sizing: border-box;
+}
+
+/* general page */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ccc;
+    color: #000;
+}
+
+/* contact page design form */
+
+form {
+    background-color: #ffffff;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 20px;
+    font-size: 15px;
+    padding: 10px;
+    border: 1px solid #000;
+}
+
+/* contact page design field */
+
+.field {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+/* contact page design border */
+
+input,
+select,
+textarea {
+    border: 1px solid #000;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* contact page design send button */
+
+.send-button {
+    background-color: #008a9c;
+    cursor: pointer;
+    color: #fff;
+    border: 1px solid #000;
+    width: 100px;
+    padding: 10px 20px;
+    font-size: 15px;
+}
+
+/* contact page design focus */
+
+input:focus,
+select:focus,
+textarea:focus {
+    background-color: #e0e0e0;
+}
+
+/* contact page design button hover */
+
+.send-button:hover {
+    background-color: #004e58;
+}
+
+/* contact page design mobile */
+
+@media (max-width: 600px) {
+    form {
+        padding: 5px;
+    }
+}
