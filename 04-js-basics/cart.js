@@ -1,6 +1,6 @@
-// takes price and count, returns the total
-function calculateTotal(price, count) {
-    return price * count;
+// takes unit price and count, returns the total
+function calculateTotal(unitPrice, count) {
+    return unitPrice * count;
 }
 
 // takes count, returns the discount percent
@@ -23,23 +23,44 @@ function getShipping(total) {
     }
 }
 
-const count1 = 1;
-const total1 = calculateTotal(19.99, count1);
-const discountPercent1 = getDiscount(count1);
-const shipping1 = getShipping(total1);
+// product counts
+const counts = [1, 3, 5];
 
-console.log(`${productName} x ${count1} = ${total1} | Discount: ${discountPercent1}% | Shipping: ${shipping1}`);
+// unit price of the products
+const unitPrice = 19.99;
 
-const count3 = 3;
-const total3 = calculateTotal(19.99, count3);
-const discountPercent3 = getDiscount(count3);
-const shipping3 = getShipping(total3);
+// result inside the loop
+for (const count of counts) {
+    // total: price and quantity
+    const total = calculateTotal(unitPrice, count);
 
-console.log(`${productName} x ${count3} = ${total3} | Discount: ${discountPercent3}% | Shipping: ${shipping3}`);
+    // discount: specify quantity
+    const discountPercent = getDiscount(count);
 
-const count5 = 5;
-const total5 = calculateTotal(19.99, count5);
-const discountPercent5 = getDiscount(count5);
-const shipping5 = getShipping(total5);
+    // shipping: depends on the total
+    const shipping = getShipping(total);
 
-console.log(`${productName} x ${count5} = ${total5} | Discount: ${discountPercent5}% | Shipping: ${shipping5}`);
+    // print the result
+    console.log(`${productName} x ${count} = ${total.toFixed(2)} | Discount: ${discountPercent}% | Shipping: ${shipping}`);
+}
+
+// price range of the products
+const cartPrices = [19.99, 5.5, 12, 30];
+// add a bag (35) to the cart
+cartPrices.push(35);
+
+// it starts from 0 because it will hold the total
+let cartTotal = 0;
+
+for (const cartPrice of cartPrices) {
+    // print the price
+    console.log(`Item: ${cartPrice.toFixed(2)}`);
+    // add price to total
+    cartTotal += cartPrice;
+}
+// print the result output
+console.log(`Cart total: ${cartTotal.toFixed(2)}`);
+// bring the shipping
+const cartShipping = getShipping(cartTotal);
+// shipping output
+console.log(`Shipping: ${cartShipping}`);
